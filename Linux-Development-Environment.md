@@ -3,10 +3,10 @@ As pretty much all software written for this project uses [ROS2 Jazzy](https://d
 
 **Currently Supported Options:**
 - [Install locally on Ubuntu 24.04](#local-install-on-ubuntu-2404)
+- [Use a Raspberry Pi Image](#raspberry-pi-image)
 - Install in Ubuntu 24.04 VM running on Windows
 - Install in Ubuntu 24.04 VM running on Mac
 - Use a docker container on any operating system
-- Install on a Raspberry Pi
 
 # Local Install on Ubuntu 24.04
 This is by far the most performent option. However you will have to either flash your device with linux or dual-boot, both of which will need some sacrifice in time, effort and disk space. If you don't want to do that, check out the other options below.
@@ -22,3 +22,5 @@ Follow the instructions [here](https://ubuntu.com/tutorials/install-ubuntu-deskt
 
 ## Dual Booth
 Follow the instructions [here](https://www.linuxtechi.com/dual-boot-windows-11-and-ubuntu-24-04/) to dual-boot Ubuntu with Windows.
+
+# Raspberry Pi Image
