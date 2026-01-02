@@ -20,7 +20,7 @@ This is by far the most performent option. However you will have to either flash
 ## Full Flash of Linux
 Follow the instructions [here](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview) to flash Ubuntu **24.04** on your device.
 
-## Dual Booth
+## Dual Boot
 Follow the instructions [here](https://www.linuxtechi.com/dual-boot-windows-11-and-ubuntu-24-04/) to dual-boot Ubuntu with Windows.
 
 # Raspberry Pi Image
