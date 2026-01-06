@@ -1,5 +1,6 @@
 # Laika Wiki
 Welcome to the official wiki for the laika quadruped!
+
 <img width="500" height="360" alt="image" src="https://github.com/user-attachments/assets/beb9cd9b-810a-4bec-ba34-1358fd27fe6e" />
 
 # Project Description
