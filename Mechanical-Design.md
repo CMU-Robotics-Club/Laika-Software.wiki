@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/ff655139-0336-4b8a-909b-bf05c0a0a7a1
 ## Overview
 
 ## Assembly
-
+The triangle goes in the square hole.
 # Test Stand
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/d149f445-1b45-492f-9ca7-7ace7619fa77" />
