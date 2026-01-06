@@ -1,1 +1,1 @@
-Big fotter
+Big footer
