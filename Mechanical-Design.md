@@ -1,6 +1,6 @@
 # Cycloidal Gearbox
 
-<img width="2475" height="800" alt="image" src="https://github.com/user-attachments/assets/13de2a99-5515-42d1-9c29-cf09e70558fc" /><img width="2355" height="800" alt="image" src="https://github.com/user-attachments/assets/382140d7-e311-4291-b0f7-9f0629d3f332" />
+<img width="2475" height="100" alt="image" src="https://github.com/user-attachments/assets/13de2a99-5515-42d1-9c29-cf09e70558fc" /><img width="2355" height="800" alt="image" src="https://github.com/user-attachments/assets/382140d7-e311-4291-b0f7-9f0629d3f332" />
 
 
 # Leg
