@@ -3,10 +3,11 @@ As pretty much all software written for this project uses [ROS2 Jazzy](https://d
 
 **Currently Supported Options:**
 - [Install Ubuntu 24.04 locally](#install-ubuntu-2404-locally)
-- [Use a Raspberry Pi Image](#raspberry-pi-image)
-- [Use a Docker container on any operating system](#docker-container)
-- Install in Ubuntu 24.04 VM running on Windows
 - [Install in Ubuntu 24.04 VM running on Mac](#install-in-ubuntu-2404-vm-running-on-an-m-chip-mac-wip)
+- [Use a Raspberry Pi Image](#raspberry-pi-image)
+- Use a Docker container on any operating system
+- Install in Ubuntu 24.04 VM running on Windows
+
 
 
 # Install Ubuntu 24.04 locally
@@ -124,5 +125,3 @@ network:
       regulatory-domain: US
 ```
 6. Finally, remove the SD card and plug it into the Raspberry Pi.
-
-# Docker Container
