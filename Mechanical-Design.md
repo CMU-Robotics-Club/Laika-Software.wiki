@@ -4,7 +4,8 @@
 [**CAD**](https://cad.onshape.com/documents/51fd16e72cc6c1767e7c5e79/w/0dc98d5943e7c5d39d26d517/e/5dc9a1a227e29c580d29a141)
 ## Overview
 We are designing our own 14:1 cycloidal gearboxes for this project. They are intended to output **100 Nm of torque and spin at 280 rpm** when paired with the Odrive s1 and M8325s Motor.
-The gearbox is intended to be 3d printed. Currently, we are testing both PLA and CF-Nylon gearboxes. We also have older versions of the gearbox, which could be laser cut out of delrin sheets. 
+
+The current gearbox design is intended to be 3D-printed out of CF-Nylon, and also contains several off-the-shelf components (fasteners, bearings). The older design of this gearbox, pictured above, was to be made out of laser-cut Delrin and manually-machined steel -- which had significant issues in performance owing to poor tolerancing. 
 
 ## Assembly
 
