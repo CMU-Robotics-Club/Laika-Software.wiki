@@ -6,7 +6,7 @@ As pretty much all software written for this project uses [ROS2 Jazzy](https://d
 - [Use a Raspberry Pi Image](#raspberry-pi-image)
 - [Use a Docker container on any operating system](#docker-container)
 - Install in Ubuntu 24.04 VM running on Windows
-- Install in Ubuntu 24.04 VM running on Mac
+- [Install in Ubuntu 24.04 VM running on Mac](#install-in-ubuntu-2404-vm-running-on-an-m-chip-mac)
 
 
 # Install Ubuntu 24.04 locally
@@ -25,6 +25,32 @@ Follow the instructions [here](https://ubuntu.com/tutorials/install-ubuntu-deskt
 
 ## Dual Boot
 Follow the instructions [here](https://www.linuxtechi.com/dual-boot-windows-11-and-ubuntu-24-04/) to dual-boot Ubuntu with Windows.
+
+# Install in Ubuntu 24.04 VM running on an M-chip Mac [WIP]
+
+1. Install [UTM](https://mac.getutm.app/)
+2. Install [Ubuntu 24.04](https://ubuntu.com/download/server/thank-you?version=24.04.3&architecture=amd64&lts=true)
+3. Open UTM select ’Create a New Virtual Machine’
+4. In Start menu, click "Virtualize"
+5. On the Operating System window, select ’Other’
+6. Select ’Browse’ and select the image you downloaded in the previous section. Keep the CD/DVD option checked. Click Continue.
+7. Allocate at least 4096MB (4GB) of memory - 8192MB (8GB) should be the upper bound of what you will need. Allocate 4 CPU cores.
+8. Allocate at least 64GB of storage. You don’t need to immediately have 64GB accessible on your system, though you will save yourself delicate and time consuming resizing later on if you do.
+9. Once on the Shared Directory page, click Continue without interacting with the page. Do not launch the VM yet.
+10. In the top right of the main UTM window, click on the settings icon and navigate to the networking settings.
+11. Change the network settings to "Bridge (Advanced)" for Network mode, "en0" for Bridged Interface, and "virtio-net-pci"
+ for Emulated Network Card.
+12. Launch the VM and complete the setup steps. After the installation is complete, click the power button on the top left of the VM window to shut it off.
+13. IMPORTANT: Navigate the the VM settings and select "USB Drive" from the menu. Next to the image ’Path’ option, remove the image by selecting ’Clear’. Otherwise, it will keep prompting you to go through the Linux installation process each time you launch the VM.
+14. Launch the VM again and login.
+15. To get the full GUI, run the following commands:
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install tasksel −y
+sudo apt install ubuntu−desktop
+sudo reboot
+```
 
 # Raspberry Pi Image
 Sometimes you don't want to use ROS2 on your own device; maybe you don't want to go through the hassle of installing Linux, or you want to share the development environment with other people. In that case, using a Raspberry Pi might be the best solution. 
