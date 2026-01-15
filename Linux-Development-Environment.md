@@ -6,7 +6,7 @@ As pretty much all software written for this project uses [ROS2 Jazzy](https://d
 - [Use a Raspberry Pi Image](#raspberry-pi-image)
 - [Use a Docker container on any operating system](#docker-container)
 - Install in Ubuntu 24.04 VM running on Windows
-- [Install in Ubuntu 24.04 VM running on Mac](#install-in-ubuntu-2404-vm-running-on-an-m-chip-mac)
+- [Install in Ubuntu 24.04 VM running on Mac](#install-in-ubuntu-2404-vm-running-on-an-m-chip-mac-wip)
 
 
 # Install Ubuntu 24.04 locally
