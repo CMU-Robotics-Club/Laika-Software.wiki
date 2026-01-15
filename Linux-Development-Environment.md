@@ -18,6 +18,8 @@ This is by far the most performant option. However, you will have to either flas
 - Your firstborn child as a sacrifice to the Linux kernel
 - Maybe your sanity if this is your first time with linux
 
+Note, other Ubuntu flavors such as Kubuntu have been able to run ROS as well. Use at your own discretion. 
+
 ## Full Flash of Linux
 Follow the instructions [here](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview) to flash Ubuntu **24.04** on your device.
 
