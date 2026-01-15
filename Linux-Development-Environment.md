@@ -29,7 +29,7 @@ Follow the instructions [here](https://www.linuxtechi.com/dual-boot-windows-11-a
 # Install in Ubuntu 24.04 VM running on an M-chip Mac [WIP]
 
 1. Install [UTM](https://mac.getutm.app/)
-2. Install [Ubuntu 24.04](https://ubuntu.com/download/server/thank-you?version=24.04.3&architecture=amd64&lts=true)
+2. Download [Ubuntu 24.04](https://ubuntu.com/download/server/thank-you?version=24.04.3&architecture=amd64&lts=true)
 3. Open UTM select ’Create a New Virtual Machine’
 4. In Start menu, click "Virtualize"
 5. On the Operating System window, select ’Other’
