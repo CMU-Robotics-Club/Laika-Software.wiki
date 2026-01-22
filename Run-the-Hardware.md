@@ -11,8 +11,12 @@ sudo ip link set up can0 type can bitrate 1000000
 ```
 You will also have to connect the motors to power.
 
-# Run Software
-To run the hardware, you will have to start multiple components. A launch file will take care of that, to use it, run (log_level argument is optional):
+# Control 2 Leg Joints with the PID Controller
+To run the hardware, you will have to start multiple components. A launch file will take care of that, in this specific example, the file will start the hardware-interface, robot-state-publisher, joint-state-publisher and laika-pid-controller.
+To use it, run (log_level argument is optional):
 ```sh
 ros2 launch laika_bringup leg.launch.py log_level:=info
 ```
+
+# Create your own launch config and configuration
+If you need to use the hardware-interface with a different controller, or otherwise have a different scenario, simply use the `leg.launch.py` file as a template and/or adapt the `laika_pid_controller` package to your needs.
