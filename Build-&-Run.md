@@ -12,8 +12,6 @@ The build command has to be run in the `<path to repository>/laika_ws` folder:
 ```sh
 cd Laika-Software/laika_ws
 ```
-
-## General Commands
 Build Command:
 ```sh
 colcon build
