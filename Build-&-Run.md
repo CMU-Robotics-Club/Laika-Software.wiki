@@ -33,10 +33,11 @@ If you are building a package of type *ament_python* and don't want to constantl
 colcon build --packages-select <package-name> --symlink-install
 ```
 
-# Run
+# Run (OUTDATED)
 After building, use these commands to run specific programms.
 
-## Run the Simulation
+<!--
+## Run the Simulation (OUTDATED)
 After building and sourcing the workspace:
 ```sh
 ros2 launch laika_sim simulation.launch.py
@@ -48,7 +49,7 @@ ros2 launch laika_sim simulation.launch.py fly:=true
 To start the simulation with the robot on a vertical slider (good for some testing):
 ```sh
 ros2 launch laika_sim simulation.launch.py slide:=true
-```
+``` -->
 
 <!-- ## Make the joints move
 After starting the simulation, run these in a seperate terminal:
@@ -67,5 +68,3 @@ Make the joints extended:
 ```sh
 ros2 run laika_control set_joints_extended
 ``` -->
-
-<!-- # Common Issues -->
