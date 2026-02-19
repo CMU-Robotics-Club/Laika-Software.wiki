@@ -20,4 +20,4 @@ ros2 launch laika_bringup simulation.launch.py config:=flying_leg log_level:=inf
 
 # Sending commands to the PID controller
 To use the `laika_pid_controller`, you have to send commands to a specific topic. For specific examples and scripts to get started look into:
-[Laika PID Controller]
+[Laika PID Controller](Laika-PID-Controller)
