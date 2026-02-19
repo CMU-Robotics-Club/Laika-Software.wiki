@@ -1,9 +1,9 @@
 # Background
-This controller trys to emulate the same nested pid structure that the odrive itself uses:
+This controller tries to emulate the same nested pid structure that the odrive itself uses:
 
 ![odrive pid structure](assets/odrive_pid_structure.png)
 
-Essentially, there are two pid controllers, and the input of the position pid output is passed as a goal to the velocity pid output.
+Essentially, there are two pid controllers, and the output of the position pid is passed as a the input to the velocity pid.
 
 All c++ code and configuration files can be found in the `laika_pid_controller` package.
 
