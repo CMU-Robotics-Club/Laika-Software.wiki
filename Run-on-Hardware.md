@@ -2,7 +2,7 @@
 Make sure to follow these guides before trying to build & run the project:
 1. [Setting up a Linux Development Environment](linux-development-environment)
 2. [Installing ROS2 and all Dependencies](ROS2-Installation-and-Setup)
-3. [Building all Packages](Build-&-Run#Build)
+3. [Building all Packages](Build)
 
 # Hardware Setup
 For now, the only *actual hardware* we have is a leg with hip and knee joint. To connect to the hardware, you will have to hook up the usb-can adapter to your device. Then run this command on linux:
