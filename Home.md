@@ -10,3 +10,6 @@ Why must a quadruped necessarily be a dog? Why not a cat? Or a deer for that sak
 - [Setting up a Linux Development Environment](linux-development-environment)
 - [Installing ROS2 and all Dependencies](ROS2-Installation-and-Setup)
 - [Build](Build)
+- [Run on Simulation](Run-On-Simulation)
+- [Run on Hardware](Run-On-Hardware)
+- [How to contribute to the Wiki](How-to-contribute-to-the-Wiki)
