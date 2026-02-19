@@ -12,4 +12,5 @@ Why must a quadruped necessarily be a dog? Why not a cat? Or a deer for that sak
 - [Build](Build)
 - [Run on Simulation](Run-On-Simulation)
 - [Run on Hardware](Run-On-Hardware)
+- [Laika PID Controller](Laika-PID-Controller)
 - [How to contribute to the Wiki](How-to-contribute-to-the-Wiki)
