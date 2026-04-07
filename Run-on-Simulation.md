@@ -20,8 +20,6 @@ To use the `laika_pid_controller`, you have to send commands to a specific topic
 
 # Visualizing Remote ROS 2 Gazebo with Foxglove over SSH
 
-This guide covers the process for visualizing a remote ROS 2 Gazebo simulation locally using Foxglove Studio over an SSH connection.
-
 ## 1. Remote Machine Setup
 
 ### Headless Gazebo Launch
