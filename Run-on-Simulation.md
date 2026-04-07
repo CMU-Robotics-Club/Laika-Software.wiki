@@ -18,6 +18,14 @@ To start the simulation together with the `laika_pid_controller` (which is the s
 To use the `laika_pid_controller`, you have to send commands to a specific topic. For specific examples and scripts to get started look into:
 [Laika PID Controller](Laika-PID-Controller)
 
+
+
+
+
+
+
+
+
 # Visualizing Remote ROS 2 Gazebo with Foxglove over SSH
 
 ## 1. Remote Machine Setup
