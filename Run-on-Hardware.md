@@ -4,6 +4,24 @@ Make sure to follow these guides before trying to build & run the project:
 2. [Installing ROS2 and all Dependencies](ROS2-Installation-and-Setup)
 3. [Building all Packages](Build)
 
+# Setup CAN Interface
+This project interfaces with hardware (such as motor controllers) using **SocketCAN**, the standard Linux CAN subsystem. To communicate with the hardware, you must install the CAN utilities and configure the CAN network interface on your machine.
+## Install CAN Utilities
+Install the `can-utils` package, which provides essential command-line tools (like `candump` and `cansend`) for debugging and interacting with the CAN bus:
+
+```sh
+sudo apt update && sudo apt install can-utils -y
+```
+
+## Verify the Connection
+You can verify that your CAN interface is active and listening for messages by dumping the network traffic to your terminal:
+
+```sh
+candump can0
+# Or if using virtual CAN: candump vcan0
+
+```
+
 # Hardware Setup
 For now, the only *actual hardware* we have is a leg with hip and knee joint. To connect to the hardware, you will have to hook up the usb-can adapter to your device. Then run this command on linux:
 ```sh
