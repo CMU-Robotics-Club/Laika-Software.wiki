@@ -22,7 +22,6 @@ candump can0
 
 ```
 
-# Hardware Setup
 For now, the only *actual hardware* we have is a leg with hip and knee joint. To connect to the hardware, you will have to hook up the usb-can adapter to your device. Then run this command on linux:
 ```sh
 sudo ip link set up can0 type can bitrate 1000000
