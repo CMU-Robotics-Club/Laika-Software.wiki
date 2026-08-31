@@ -37,6 +37,26 @@ sudo apt update && sudo apt upgrade -y
 ```sh
 sudo apt install ros-jazzy-ros-base
 ```
+5. Environment setup
+Source the setup script to initialize ROS2 environment variables (such as `ROS_DISTRO`). You must match the script extension to your current shell (`zsh` or `bash`).
+
+**For Zsh users:**
+```sh
+source /opt/ros/jazzy/setup.zsh
+```
+To automatically source ROS2 in every new Zsh terminal session:
+```sh
+echo "source /opt/ros/jazzy/setup.zsh" >> ~/.zshrc
+```
+
+**For Bash users:**
+```sh
+source /opt/ros/jazzy/setup.bash
+```
+To automatically source ROS2 in every new Bash terminal session:
+```sh
+echo "source /opt/ros/jazzy/setup.bash" >> ~/.bashrc
+```
 
 # Install Dependencies
 To automatically install all necessary dependencies, this projects uses [rosdep](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Rosdep.html). 
