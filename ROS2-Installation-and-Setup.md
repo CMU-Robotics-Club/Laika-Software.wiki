@@ -78,8 +78,3 @@ Now, clone this repository and use rosdep to install all dependencies automatica
 cd laika_ws && rosdep install --from-paths src -y --ignore-src
 ```
 ***
-# Setup CAN Interface
-This project interfaces with hardware (such as motor controllers) using **SocketCAN**, the standard Linux CAN subsystem. To communicate with the hardware, you must install the CAN utilities and configure the CAN network interface on your machine.
-
-
-```
